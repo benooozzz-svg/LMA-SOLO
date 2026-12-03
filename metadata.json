@@ -1,0 +1,8 @@
+{
+  "name": "Monitoring Saldo ATM & CRM Kantor",
+  "description": "Aplikasi monitoring saldo ATM & CRM kantor berbasis Google Apps Script dan Google Spreadsheet dengan import Excel per jam, deteksi saldo urgent dibawah 20%, analisis penurunan saldo per jam, laporan data, dan manajemen user akses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
